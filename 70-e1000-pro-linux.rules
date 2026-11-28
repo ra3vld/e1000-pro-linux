@@ -1,0 +1,2 @@
+# Match the USB device node and grant access to the active local session.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0d28", ATTR{idProduct}=="ccdd", ATTR{product}=="MH-DISK/VCP", TAG+="uaccess"
